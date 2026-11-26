@@ -1,4 +1,3 @@
 Halló heimur
 Ég er að læra á Git!
 Hér er ég að bæta við texta samkvæmt verkefninu
-Önnur mistök
