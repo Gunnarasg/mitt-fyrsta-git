@@ -1,1 +1,2 @@
 Halló heimur
+Ég er að læra á Git!
